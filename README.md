@@ -1,6 +1,6 @@
 ## Hi, I'm Russal 👋
 
-I build web and iOS products end to end, from the Firebase backend to the details of the UI. I also organise [GDG Sydney](https://github.com/gdg-sydney). Open to full-time roles in Sydney or remote.
+I build web and iOS products end to end, from the Firebase backend to the details of the UI. I also organise [GDG Sydney](https://github.com/gdgsydney). Open to full-time roles in Sydney or remote.
 
 ### Projects
 - **[TrackSense](https://russal.dev/project/tracksense)**: an iOS music player built on Apple Music, designed and built solo. Playback syncs across devices in real time, and listening sessions can be shared with a code. Shipped to the App Store, currently not available.
@@ -15,7 +15,7 @@ I build web and iOS products end to end, from the Firebase backend to the detail
 
 ### Community
 - Organiser, GDG Sydney: monthly meetups, workshops and DevFest
-- Built the [GDG Sydney organiser admin](https://github.com/gdg-sydney/admin): speaker portal, speaker emails and tickets, analytics and Google sign-in
+- Built the [GDG Sydney organiser admin](https://github.com/gdgsydney/admin): speaker portal, speaker emails and tickets, analytics and Google sign-in
 
 ### Stack
 React · TypeScript · Node.js · Astro · Firebase · SwiftUI · MusicKit · Expo / React Native
