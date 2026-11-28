@@ -23,7 +23,7 @@ I build web and iOS products end to end, from the Firebase backend to the detail
   <img src="images/gdg-speaker-portal.webp" alt="GDG Sydney speaker portal with a speaker badge and a talk agenda timeline" width="480">
 
 ### Stack
-React · TypeScript · Node.js · Astro · Firebase · SwiftUI · Expo / React Native
+React · TypeScript · Node.js · Astro · Firebase · SwiftUI · MusicKit · Expo / React Native
 
 ### Get in touch
 [russal.dev](https://russal.dev) · [LinkedIn](https://www.linkedin.com/in/rarya618) · [email](mailto:hello@russal.dev)
