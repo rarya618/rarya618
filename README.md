@@ -13,7 +13,6 @@ I build full-stack web apps and iOS apps, and I organise [GDG Sydney](https://gi
 ### Community
 - Organiser, GDG Sydney: monthly meetups, workshops and DevFest
 - Built the [GDG Sydney organiser admin](https://github.com/gdg-sydney/admin): speaker portal, speaker emails and tickets, analytics and Google sign-in
-- [Speaking at DevFest Melbourne: add title or date, or delete this line]
 
 ### Stack
 React · TypeScript · Node.js · Astro · Firebase · SwiftUI · MusicKit · Expo / React Native
