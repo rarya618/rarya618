@@ -3,8 +3,8 @@
 I build full-stack web apps and iOS apps, and I organise [GDG Sydney](https://github.com/gdg-sydney).
 
 ### Building now
-- **[Storia](https://github.com/rarya618/Storia)**: a screenwriting app that sets the page as you write. Web (React, TypeScript, Firebase) and native (Expo). Closed beta.
-- **[Checkpad](https://github.com/rarya618/checkpad)**: event check-in for meetups. Attendees check in from a link or QR code; organisers run the room from a dashboard.
+- **[Storia](https://github.com/rarya618/Storia)**: a screenwriting app that sets the page as you write. Web (React, TypeScript, Firebase) and native (Expo). In closed beta: [storia.russal.dev](https://storia.russal.dev).
+- **[Checkpad](https://github.com/rarya618/checkpad)**: event check-in for meetups. Attendees check in from a link or QR code; organisers run the room from a dashboard. Live at [checkpad.app](https://checkpad.app).
 
 ### Open source
 - React Native: [iOS: reload input views when autoCapitalize/autoCorrect/spellCheck change on a focused TextInput (Fabric)](https://github.com/react/react-native/pull/60319) (merged)
