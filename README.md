@@ -3,7 +3,7 @@
 I build web and iOS products end to end, from the Firebase backend to the details of the UI. I also organise [GDG Sydney](https://github.com/gdg-sydney). Open to full-time roles in Sydney or remote.
 
 ### Projects
-- **[TrackSense](https://russal.dev/project/tracksense)**: an iOS music player built on Apple Music, designed and built solo. Playback syncs across devices in real time, and listening sessions can be shared with a code. Shipped to the App Store, now unlisted.
+- **[TrackSense](https://russal.dev/project/tracksense)**: an iOS music player built on Apple Music, designed and built solo. Playback syncs across devices in real time, and listening sessions can be shared with a code. Shipped to the App Store, currently not available.
 - **[Storia](https://github.com/rarya618/Storia)**: a screenwriting app that sets the page as you write. Web (React, TypeScript, Firebase) and native (Expo). In closed beta: [storia.russal.dev](https://storia.russal.dev).
 - **[Checkpad](https://github.com/rarya618/checkpad)**: event check-in for meetups. Attendees check in from a link or QR code; organisers run the room from a dashboard. Live at [checkpad.app](https://checkpad.app) and used for check-in at GDG Sydney events.
 
