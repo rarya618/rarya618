@@ -4,7 +4,7 @@ I build web and iOS products end to end, from the Firebase backend to the detail
 
 ### Projects
 - **[TrackSense](https://russal.dev/project/tracksense)**: an iOS music player built on Apple Music, designed and built solo. Playback syncs across devices in real time, and listening sessions can be shared with a code. Shipped to the App Store, currently not available.
-- **[Storia](https://github.com/rarya618/Storia)**: a screenwriting app that sets the page to industry format as you write. Drafts carry revision colours, each project has a board for planning scenes on cards, and scripts import from Final Draft and WriterDuet. Web (React, TypeScript, Firebase), with a native Expo app in early development. In closed beta: [storia.russal.dev](https://storia.russal.dev).
+- **[Storia](https://github.com/rarya618/Storia)**: a screenwriting app that sets the page to industry format as you write. Web (React, TypeScript, Firebase), with a native Expo app in early development. In closed beta: [storia.russal.dev](https://storia.russal.dev).
 - **[Checkpad](https://github.com/rarya618/checkpad)**: event check-in for meetups. Attendees check in from a link or QR code; organisers run the room from a dashboard. Live at [checkpad.app](https://checkpad.app) and used for check-in at GDG Sydney events.
 
 <img src="images/tracksense-now-playing.webp" alt="TrackSense now-playing screen, coloured green from the album art, with playback controls and a speaker picker" height="300"> <img src="images/checkpad-dashboard.webp" alt="Checkpad organiser dashboard showing 41 of 109 attendees checked in" height="300">
