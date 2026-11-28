@@ -1,16 +1,21 @@
-## Hi there 👋
+## Hi, I'm Russal 👋
 
-<!--
-**rarya618/rarya618** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build full-stack web apps and iOS apps, and I organise [GDG Sydney](https://github.com/gdg-sydney).
 
-Here are some ideas to get you started:
+### Building now
+- **[Storia](https://github.com/rarya618/Storia)**: a screenwriting app that sets the page as you write. Web (React, TypeScript, Firebase) and native (Expo). Closed beta.
+- **[Checkpad](https://github.com/rarya618/checkpad)**: event check-in for meetups. Attendees check in from a link or QR code; organisers run the room from a dashboard.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Open source
+- React Native: [iOS: reload input views when autoCapitalize/autoCorrect/spellCheck change on a focused TextInput (Fabric)]([link to your PR])
+- Astro: [PR title]([link]) · [PR title]([link])
+
+### Community
+- Organiser, GDG Sydney: monthly meetups, workshops and DevFest
+- [Speaking at DevFest Melbourne: add title or date, or delete this line]
+
+### Stack
+React · TypeScript · Node.js · Astro · Firebase · SwiftUI · MusicKit · Expo / React Native
+
+### Get in touch
+[russal.dev](https://russal.dev) · [LinkedIn]([link]) · [email](mailto:hello@russal.dev)
