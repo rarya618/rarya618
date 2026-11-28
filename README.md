@@ -15,7 +15,7 @@ I build full-stack web apps and iOS apps, and I organise [GDG Sydney](https://gi
 - Built the [GDG Sydney organiser admin](https://github.com/gdg-sydney/admin): speaker portal, speaker emails and tickets, analytics and Google sign-in
 
 ### Stack
-React · TypeScript · Node.js · Astro · Firebase · SwiftUI · MusicKit · Expo / React Native
+React · TypeScript · Node.js · Astro · Firebase · SwiftUI · Expo / React Native
 
 ### Get in touch
 [russal.dev](https://russal.dev) · [LinkedIn](https://www.linkedin.com/in/rarya618) · [email](mailto:hello@russal.dev)
