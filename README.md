@@ -8,7 +8,7 @@ I build full-stack web apps and iOS apps, and I organise [GDG Sydney](https://gi
 
 ### Open source
 - React Native: [iOS: reload input views when autoCapitalize/autoCorrect/spellCheck change on a focused TextInput (Fabric)](https://github.com/react/react-native/pull/60319) (merged)
-- Astro: [fix(vercel): give each path forwarded by edge middleware its own CDN cache key](https://github.com/withastro/astro/pull/18867) (open) · [fix(server-islands): make prerendered island output reproducible across builds](https://github.com/withastro/astro/pull/18864) (open)
+- Astro: [Vercel: separate CDN cache keys for edge-middleware paths](https://github.com/withastro/astro/pull/18867) (open) · [Reproducible builds for prerendered server islands](https://github.com/withastro/astro/pull/18864) (open)
 
 ### Community
 - Organiser, GDG Sydney: monthly meetups, workshops and DevFest
