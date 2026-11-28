@@ -18,4 +18,4 @@ I build full-stack web apps and iOS apps, and I organise [GDG Sydney](https://gi
 React · TypeScript · Node.js · Astro · Firebase · SwiftUI · MusicKit · Expo / React Native
 
 ### Get in touch
-[russal.dev](https://russal.dev) · [LinkedIn]([link]) · [email](mailto:hello@russal.dev)
+[russal.dev](https://russal.dev) · [LinkedIn](https://www.linkedin.com/in/rarya618) · [email](mailto:hello@russal.dev)
