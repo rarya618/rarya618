@@ -1,6 +1,6 @@
 ## Hi, I'm Russal 👋
 
-I build web and iOS products end to end, from the Firebase backend to the details of the UI. I also organise [GDG Sydney](https://github.com/gdg-sydney).
+I build web and iOS products end to end, from the Firebase backend to the details of the UI. I also organise [GDG Sydney](https://github.com/gdg-sydney). Open to full-time roles in Sydney or remote.
 
 ### Building now
 - **[Storia](https://github.com/rarya618/Storia)**: a screenwriting app that sets the page as you write. Web (React, TypeScript, Firebase) and native (Expo). In closed beta: [storia.russal.dev](https://storia.russal.dev).
