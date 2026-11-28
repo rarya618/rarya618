@@ -7,8 +7,8 @@ I build full-stack web apps and iOS apps, and I organise [GDG Sydney](https://gi
 - **[Checkpad](https://github.com/rarya618/checkpad)**: event check-in for meetups. Attendees check in from a link or QR code; organisers run the room from a dashboard.
 
 ### Open source
-- React Native: [iOS: reload input views when autoCapitalize/autoCorrect/spellCheck change on a focused TextInput (Fabric)]([link to your PR])
-- Astro: [PR title]([link]) · [PR title]([link])
+- React Native: [iOS: reload input views when autoCapitalize/autoCorrect/spellCheck change on a focused TextInput (Fabric)](https://github.com/react/react-native/pull/60319) (merged)
+- Astro: [fix(vercel): give each path forwarded by edge middleware its own CDN cache key](https://github.com/withastro/astro/pull/18867) (open) · [fix(server-islands): make prerendered island output reproducible across builds](https://github.com/withastro/astro/pull/18864) (open)
 
 ### Community
 - Organiser, GDG Sydney: monthly meetups, workshops and DevFest
