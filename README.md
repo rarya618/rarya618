@@ -11,7 +11,7 @@ I build web and iOS products end to end, from the Firebase backend to the detail
 
 ### Open source
 - React Native: [iOS: reload input views when autoCapitalize/autoCorrect/spellCheck change on a focused TextInput (Fabric)](https://github.com/react/react-native/pull/60319) (merged)
-- Firebase CLI: [Respect NO_PROXY for direct connections](https://github.com/firebase/firebase-tools/pull/11614) (open) · [Storage emulator: honor Content-Range in chunked resumable uploads](https://github.com/firebase/firebase-tools/pull/11613) (open)
+- Firebase CLI: [Respect NO_PROXY for direct connections](https://github.com/firebase/firebase-tools/pull/11614) (open) · [Storage emulator: honor Content-Range in chunked resumable uploads](https://github.com/firebase/firebase-tools/pull/11613) (open) · [Keep secret versions still in use when pruning](https://github.com/firebase/firebase-tools/pull/11623) (open)
 - Astro: [Vercel: separate CDN cache keys for edge-middleware paths](https://github.com/withastro/astro/pull/18867) (open) · [Reproducible builds for prerendered server islands](https://github.com/withastro/astro/pull/18864) (open)
 
 ### Community
