@@ -17,7 +17,7 @@ I build web and iOS products end to end, from the Firebase backend to the detail
 ### Community
 - Organiser, GDG Sydney: monthly meetups, workshops and DevFest
 - Built the [GDG Sydney organiser admin](https://github.com/gdgsydney/admin): speaker portal, speaker emails and tickets, analytics and Google sign-in
-- Built parts of the [GDG Sydney website](https://github.com/gdgsydney/website): the speaker sign-up page, where speakers pick the months they could present in, and short-link redirects tracked in Google Analytics
+- Built the [GDG Sydney website](https://github.com/gdgsydney/website), live at [gdgsydney.com](https://gdgsydney.com): speaker sign-up, where speakers pick the months they could present in, and short links tracked in Google Analytics
 
 ### Stack
 React · TypeScript · Node.js · Astro · Firebase · SwiftUI · MusicKit · Expo / React Native
