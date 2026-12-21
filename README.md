@@ -1,26 +1,45 @@
-## Hi, I'm Russal 👋
+## Hi, I'm Russal
 
-I build web and iOS products end to end, from the Firebase backend to the details of the UI. I also organise [GDG Sydney](https://github.com/gdgsydney). Open to full-time roles in Sydney or remote.
+I'm a software engineer in Sydney, 3+ years in. I do both the design and the code, and I like taking a product from a rough Figma file all the way to real people using it.
 
-### Projects
-- **[TrackSense](https://russal.dev/project/tracksense)**: an iOS music player built on Apple Music, designed and built solo. Playback syncs across devices in real time, and listening sessions can be shared with a code. Shipped to the App Store, currently not available.
-- **[Storia](https://github.com/rarya618/Storia)**: a screenwriting app that sets the page to industry format as you write. Web (React, TypeScript, Firebase), with a native Expo app in early development. In closed beta: [storia.russal.dev](https://storia.russal.dev).
-- **[Checkpad](https://github.com/rarya618/checkpad)**: event check-in for meetups. Attendees check in from a link or QR code; organisers run the room from a dashboard. Live at [checkpad.app](https://checkpad.app) and used for check-in at GDG Sydney events.
+Looking for full-time engineering roles in Sydney or remote.
 
-<img src="images/tracksense-now-playing.webp" alt="TrackSense now-playing screen, coloured green from the album art, with playback controls and a speaker picker" height="300"> <img src="images/checkpad-dashboard.webp" alt="Checkpad organiser dashboard showing 41 of 109 attendees checked in" height="300">
+### [Checkpad](https://github.com/rarya618/checkpad)
+
+A friend at GDG Sydney was venting about how painful Bevy's door check-in was, with everyone digging through email for a PDF ticket while a queue built up behind them. I flipped it around in about two hours: put one QR code at the entrance, let people type their email to check themselves in, and give organisers a live dashboard.
+
+That first version ran 14 events across two GDG chapters with 1,040 check-ins and 461 walk-ins registered at the door. I've since rebuilt it from scratch at [checkpad.app](https://checkpad.app) so any meetup can use it (Astro for the check-in page, React for the dashboard, Firebase underneath).
+
+### [Storia](https://github.com/rarya618/Storia)
+
+A screenwriting app in closed beta at [storia.russal.dev](https://storia.russal.dev). You write the scene and it formats headings, action, dialogue and transitions to industry margins as you type, without making you fight the editor. Built on React, TypeScript and Firebase, with an Expo app in the works sharing the same core logic.
+
+### [TrackSense](https://russal.dev/project/tracksense)
+
+I kept having to open the Mac app just to check my Apple Music play counts, so I started building a small stats app to learn Swift. It got out of hand and turned into a full Apple Music player in SwiftUI and MusicKit, with playback synced across devices over Firebase Realtime Database, shared listening sessions with a 6-character code, and colours pulled from the album art.
+
+I designed and shipped it solo to the App Store, though it isn't on the store right now. The iOS code is up at [tracksensefm/iOS](https://github.com/tracksensefm/iOS).
+
+<a href="https://russal.dev/project/tracksense"><img src="images/tracksense-now-playing.webp" alt="TrackSense now-playing screen, coloured green from the album art, with playback controls and a speaker picker" height="300"></a> <a href="https://checkpad.app"><img src="images/checkpad-dashboard.webp" alt="Checkpad organiser dashboard showing 41 of 109 attendees checked in" height="300"></a>
+
+### GDG Sydney and speaking
+
+I help run [GDG Sydney](https://gdgsydney.com): monthly meetups, Builder Nights, workshops, and DevFest Sydney 2026 (200+ attendees).
+
+I was the solo developer behind the chapter's software, with 850+ commits across two repos. The [website](https://github.com/gdgsydney/website) is an Astro site with live Bevy events, `/llms.txt`, and a WebMCP tool so AI agents can propose talks. Behind it, the [back office](https://github.com/gdgsydney/admin) (Next.js and Firebase) is where we review proposals, manage volunteers, send emails, and give speakers a portal to track their talks.
+
+At DevFest Melbourne 2026 I gave a talk on Firebase Realtime Database presence and how an app figures out you closed your laptop lid when a connection never says goodbye ([code](https://github.com/rarya618/firebase-presence-talk), [live demo](https://presence-talk-demo.web.app)).
 
 ### Open source
-- React Native: [iOS: reload input views when autoCapitalize/autoCorrect/spellCheck change on a focused TextInput (Fabric)](https://github.com/react/react-native/pull/60319) (merged)
-- Firebase CLI: [Respect NO_PROXY for direct connections](https://github.com/firebase/firebase-tools/pull/11614) (merged) · [Storage emulator: honor Content-Range in chunked resumable uploads](https://github.com/firebase/firebase-tools/pull/11613) (open) · [Keep secret versions still in use when pruning](https://github.com/firebase/firebase-tools/pull/11623) (open)
-- Astro: [Vercel: separate CDN cache keys for edge-middleware paths](https://github.com/withastro/astro/pull/18867) (merged) · [Reproducible builds for prerendered server islands](https://github.com/withastro/astro/pull/18864) (open)
 
-### Community
-- Organiser, GDG Sydney: monthly meetups, workshops and DevFest
-- Built the [GDG Sydney organiser admin](https://github.com/gdgsydney/admin): speaker portal, speaker emails and tickets, analytics and Google sign-in
-- Built the [GDG Sydney website](https://github.com/gdgsydney/website), live at [gdgsydney.com](https://gdgsydney.com): speaker sign-up, where speakers pick the months they could present in, and short links tracked in Google Analytics
+A few fixes I've had merged upstream:
 
-### Stack
-React · TypeScript · Node.js · Astro · Firebase · SwiftUI · MusicKit · Expo / React Native
+- Fixed a React Native Fabric bug on iOS where changing `autoCapitalize`, `autoCorrect` or `spellCheck` on a focused `TextInput` didn't reload the input views ([#60319](https://github.com/react/react-native/pull/60319)).
+- Got the Firebase CLI's `apiv2` client to respect `NO_PROXY` for direct connections ([#11614](https://github.com/firebase/firebase-tools/pull/11614)).
+- Separated Vercel CDN cache keys in Astro for paths routed through edge middleware ([#18867](https://github.com/withastro/astro/pull/18867)).
 
-### Get in touch
-[russal.dev](https://russal.dev) · [LinkedIn](https://www.linkedin.com/in/rarya618) · [email](mailto:hello@russal.dev)
+### Usually working with
+
+TypeScript, React, Next.js, Astro, Node.js, Firebase, SwiftUI, MusicKit, Expo / React Native, Figma.
+
+[russal.dev](https://russal.dev) · [LinkedIn](https://www.linkedin.com/in/rarya618) · [hello@russal.dev](mailto:hello@russal.dev)
