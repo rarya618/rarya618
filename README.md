@@ -24,9 +24,11 @@ I designed and shipped it solo to the App Store, though it isn't on the store ri
 
 ### GDG Sydney and speaking
 
-I help run [GDG Sydney](https://gdgsydney.com): monthly meetups, Builder Nights, workshops, and DevFest Sydney 2026 (200+ attendees).
+I help run [GDG Sydney](https://gdgsydney.com): monthly meetups, Builder Nights, workshops, and DevFest Sydney 2026 (200+ attendees). I built the chapter's software solo, with 850+ commits across three repos:
 
-I was the solo developer behind the chapter's software, with 850+ commits across three repos. The [website](https://github.com/gdgsydney/website) is an Astro site with live Bevy events, `/llms.txt`, and a WebMCP tool so AI agents can propose talks. Behind it, the [back office](https://github.com/gdgsydney/admin) (Next.js and Firebase) is where we review proposals, manage volunteers, send emails, and give speakers a portal to track their talks. I also built an [agent skill](https://github.com/gdgsydney/linkedin-writing-skill) the team uses to draft event posts in our voice, with a Python test suite that checks both its structure and the posts it generates.
+- [Website](https://github.com/gdgsydney/website): Astro site with live Bevy events, `/llms.txt`, and a WebMCP tool so AI agents can propose talks.
+- [Back office](https://github.com/gdgsydney/admin): Next.js and Firebase app for reviewing proposals, managing volunteers, sending emails, and giving speakers a portal to track their talks.
+- [Agent skill](https://github.com/gdgsydney/linkedin-writing-skill): Drafts event posts in our voice, backed by a Python test suite that checks both its structure and generated posts.
 
 At DevFest Melbourne 2026, I gave a talk on Firebase Realtime Database presence and how an app figures out you closed your laptop lid when a connection never says goodbye ([code](https://github.com/rarya618/firebase-presence-talk), [live demo](https://presence-talk-demo.web.app)).
 
