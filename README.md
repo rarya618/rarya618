@@ -12,7 +12,7 @@ That first version ran 14 events across two GDG chapters with 1,040 check-ins an
 
 ### [Storia](https://github.com/rarya618/Storia)
 
-A screenwriting app in closed beta at [storia.russal.dev](https://storia.russal.dev). You write the scene and it formats headings, action, dialogue and transitions to industry margins as you type, without making you fight the editor. Built on React, TypeScript and Firebase, with an Expo app in the works sharing the same core logic.
+A screenwriting app in closed beta at [storia.russal.dev](https://storia.russal.dev). You write the scene and it formats headings, action, dialogue, and transitions to industry margins as you type, without making you fight the editor. Built on React, TypeScript, and Firebase, with an Expo app in the works sharing the same core logic.
 
 ### [TrackSense](https://russal.dev/project/tracksense)
 
@@ -26,15 +26,15 @@ I designed and shipped it solo to the App Store, though it isn't on the store ri
 
 I help run [GDG Sydney](https://gdgsydney.com): monthly meetups, Builder Nights, workshops, and DevFest Sydney 2026 (200+ attendees).
 
-I was the solo developer behind the chapter's software, with 850+ commits across two repos. The [website](https://github.com/gdgsydney/website) is an Astro site with live Bevy events, `/llms.txt`, and a WebMCP tool so AI agents can propose talks. Behind it, the [back office](https://github.com/gdgsydney/admin) (Next.js and Firebase) is where we review proposals, manage volunteers, send emails, and give speakers a portal to track their talks. I also built an [agent skill](https://github.com/gdgsydney/linkedin-writing-skill) the team uses to draft event posts in our voice, with a Python test suite that checks both its structure and the posts it generates.
+I was the solo developer behind the chapter's software, with 850+ commits across three repos. The [website](https://github.com/gdgsydney/website) is an Astro site with live Bevy events, `/llms.txt`, and a WebMCP tool so AI agents can propose talks. Behind it, the [back office](https://github.com/gdgsydney/admin) (Next.js and Firebase) is where we review proposals, manage volunteers, send emails, and give speakers a portal to track their talks. I also built an [agent skill](https://github.com/gdgsydney/linkedin-writing-skill) the team uses to draft event posts in our voice, with a Python test suite that checks both its structure and the posts it generates.
 
-At DevFest Melbourne 2026 I gave a talk on Firebase Realtime Database presence and how an app figures out you closed your laptop lid when a connection never says goodbye ([code](https://github.com/rarya618/firebase-presence-talk), [live demo](https://presence-talk-demo.web.app)).
+At DevFest Melbourne 2026, I gave a talk on Firebase Realtime Database presence and how an app figures out you closed your laptop lid when a connection never says goodbye ([code](https://github.com/rarya618/firebase-presence-talk), [live demo](https://presence-talk-demo.web.app)).
 
 ### Open source
 
 A few fixes I've had merged upstream:
 
-- Fixed a React Native Fabric bug on iOS where changing `autoCapitalize`, `autoCorrect` or `spellCheck` on a focused `TextInput` didn't reload the input views ([#60319](https://github.com/react/react-native/pull/60319)).
+- Fixed a React Native Fabric bug on iOS where changing `autoCapitalize`, `autoCorrect`, or `spellCheck` on a focused `TextInput` didn't reload the input views ([#60319](https://github.com/react/react-native/pull/60319)).
 - Got the Firebase CLI's `apiv2` client to respect `NO_PROXY` for direct connections ([#11614](https://github.com/firebase/firebase-tools/pull/11614)).
 - Separated Vercel CDN cache keys in Astro for paths routed through edge middleware ([#18867](https://github.com/withastro/astro/pull/18867)).
 
