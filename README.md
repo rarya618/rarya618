@@ -1,6 +1,6 @@
 ## Hi, I'm Russal
 
-Software engineer in Sydney, 3+ years in. I design and build products end-to-end—usually starting with an annoying problem and taking it from a rough Figma file to people actually using it.
+Software engineer in Sydney, 3+ years in. I design and build products end-to-end, usually starting with an annoying problem and taking it from a rough Figma file to people actually using it.
 
 Looking for full-time engineering roles in Sydney or remote.
 
